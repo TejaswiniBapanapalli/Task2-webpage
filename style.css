@@ -1,0 +1,85 @@
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #333;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+}
+nav h1 {
+    margin: 0;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+}
+nav ul li {
+    margin-left: 20px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Sections */
+section {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Contact Form */
+form {
+    display: grid;
+    gap: 10px;
+}
+input, textarea, button {
+    padding: 10px;
+    font-size: 1rem;
+}
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #45a049;
+}
+
+/* To-Do List */
+.todo-container {
+    display: flex;
+    gap: 10px;
+}
+#taskList {
+    list-style: none;
+    padding: 0;
+}
+#taskList li {
+    background: #f4f4f4;
+    padding: 10px;
+    margin: 5px 0;
+    display: flex;
+    justify-content: space-between;
+}
+.delete-btn {
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Responsive Layout */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+    }
+}
